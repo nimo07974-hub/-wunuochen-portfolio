@@ -1,0 +1,597 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>吴诺晨作品集</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="home-body">
+    <header class="site-header home-header">
+      <a class="brand home-brand" href="index.html">吴诺晨作品集</a>
+      <nav class="nav-links home-nav" aria-label="主导航">
+        <a href="#selected-projects" data-nav-link>项目</a>
+        <a href="#about" data-nav-link>关于</a>
+        <a href="./public/files/resume-wunuochen.pdf" download="吴诺晨-视觉设计与动效设计实习生-简历.pdf" data-resume-download>简历下载</a>
+        <a href="#contact" data-nav-link>联系方式</a>
+      </nav>
+    </header>
+
+    <main class="home-main">
+      <section class="internship-hero" id="top">
+        <div class="internship-hero-copy">
+          <p class="home-kicker">视觉设计 · 动效设计 · 互动媒体</p>
+          <h1>吴诺晨</h1>
+          <h2>视觉设计 / 动效设计实习生</h2>
+          <p>
+            关注动态图形与视觉叙事，擅长将复杂信息转化为清晰、具有节奏感的视觉内容，并具备三维设计与互动项目经验。
+          </p>
+          <div class="home-actions" aria-label="首页快捷入口">
+            <a class="home-button primary" href="#selected-projects">查看作品</a>
+            <a class="home-button" href="./public/files/resume-wunuochen.pdf" target="_blank" rel="noopener noreferrer" data-resume-preview>查看简历</a>
+            <a class="home-button" href="./public/files/resume-wunuochen.pdf" download="吴诺晨-视觉设计与动效设计实习生-简历.pdf" data-resume-download>下载简历</a>
+            <a class="home-button" href="#contact">联系我</a>
+          </div>
+        </div>
+
+        <div class="internship-carousel" aria-label="精选项目轮播">
+          <div class="carousel-track" data-carousel-track></div>
+          <div class="carousel-controls" aria-label="轮播控制">
+            <button type="button" class="carousel-button" data-carousel-prev aria-label="上一张">‹</button>
+            <button type="button" class="carousel-button" data-carousel-next aria-label="下一张">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-section capability-section" aria-labelledby="capability-title">
+        <div class="home-section-heading compact-heading">
+          <p class="home-kicker">Core Skills</p>
+          <h2 id="capability-title">核心能力</h2>
+        </div>
+        <div class="capability-list" data-skill-list></div>
+      </section>
+
+      <section class="home-section selected-section" id="selected-projects" aria-labelledby="selected-title">
+        <div class="home-section-heading">
+          <p class="home-kicker">Selected Works</p>
+          <h2 id="selected-title">精选项目</h2>
+        </div>
+        <div class="featured-projects" data-featured-projects></div>
+      </section>
+
+      <section class="home-section other-work-section" aria-labelledby="other-title" data-other-work-section>
+        <div class="home-section-heading compact-heading">
+          <p class="home-kicker">More Work</p>
+          <h2 id="other-title">其他作品</h2>
+        </div>
+        <div class="other-work-list" data-other-works></div>
+      </section>
+
+      <section class="home-section ai-workflow-section" aria-labelledby="ai-title">
+        <div class="ai-workflow-layout">
+          <div class="ai-workflow-side">
+            <p class="home-kicker">AI-assisted Workflow</p>
+          </div>
+          <div class="ai-workflow-main">
+            <h2 id="ai-title">AI辅助工作流</h2>
+            <p class="ai-workflow-intro">
+              将生成式AI用于创意探索、视觉素材生成、内容整理与原型开发，并通过人工筛选、修改和风格统一，使工具服务于最终设计判断。
+            </p>
+            <div class="ai-tool-grid" data-ai-tools></div>
+            <p class="home-ai-note">AI负责扩展可能性，最终的设计判断、筛选与落地仍由我完成。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="home-footer compact-contact-footer" id="about">
+      <div class="footer-about">
+        <p class="home-kicker">About</p>
+        <p>
+          江南大学数字媒体艺术专业本科生，专业前 10%，正在寻找视觉设计、动效设计与数字内容相关实习。我尤其关注动态图形、互动叙事，以及如何将复杂内容转化为清晰、有吸引力的视觉体验。
+        </p>
+      </div>
+      <div class="footer-contact" id="contact">
+        <p class="home-kicker">Contact</p>
+        <h2>联系我</h2>
+        <p class="contact-intro">目前正在寻找视觉设计、动效设计及数字内容相关实习机会，欢迎通过邮箱或电话与我联系。</p>
+        <dl class="contact-list" data-contact-list></dl>
+        <p class="copy-feedback" data-copy-feedback aria-live="polite"></p>
+      </div>
+    </footer>
+
+    <script>
+      const siteConfig = {
+        contact: {
+          email: "wunuochen.work@outlook.com",
+          phone: "18964718801",
+          phoneHref: "+8618964718801",
+          resumeLocalPath: "./public/files/resume-wunuochen.pdf",
+          resumeDeployPath: "/public/files/resume-wunuochen.pdf",
+          resumeFilename: "吴诺晨-视觉设计与动效设计实习生-简历.pdf",
+        },
+        carouselProjects: ["medicalMg", "tashijie", "shadowPlay"],
+        skills: [
+          {
+            title: "动态图形",
+            tools: "After Effects动态图形、MG动画与视频包装。",
+            representative: "医学科普 MG 动画系列",
+          },
+          {
+            title: "视觉设计",
+            tools: "信息层级、版式组织、视觉素材与系列风格控制。",
+            representative: "医学科普 MG 动画系列 / 凝视者",
+          },
+          {
+            title: "三维表达",
+            tools: "Blender角色建模、渲染与实体打印呈现。",
+            representative: "踏世界",
+          },
+          {
+            title: "互动媒体",
+            tools: "交互流程、游戏体验、网页原型与系统界面设计。",
+            representative: "披影 / 凝视者",
+          },
+          {
+            title: "AI辅助创作",
+            tools: "视觉概念探索、AI图像与视频生成、内容整理及原型迭代。",
+            representative: "凝视者 / 披影 / 作品集网页",
+          },
+        ],
+        projects: {
+          medicalMg: {
+            status: "published",
+            featured: true,
+            order: 1,
+            title: "医学科普 MG 动画系列",
+            eyebrow: "真实委托 / MG动画",
+            meta: "系列科普内容 / After Effects / 信息可视化",
+            role: "真实委托项目 / 医学科普 / 动态图形",
+            description:
+              "将复杂医学知识转化为清晰、有节奏的动态图形内容，独立完成系列视频的视觉设计、动画制作与后期交付。",
+            shortDescription:
+              "将复杂医学知识转化为清晰、有节奏的动态图形内容，独立完成系列视频的视觉设计、动画制作与后期交付。",
+            abilities: ["动态图形", "视觉设计", "内容转译", "系列交付"],
+            cover: "assets/images/medical-mg/cover-web.jpg",
+            href: "projects/medical-mg.html",
+            alt: "医学科普 MG 动画系列项目总览图",
+          },
+          tashijie: {
+            status: "published",
+            title: "踏世界",
+            meta: "个人项目 / 3D角色设计",
+            role: "IP 设计 / Blender / 实体打印",
+            description:
+              "以中国地貌和精神旅行为核心，完成旅行机器人IP从概念到三维实体的完整表达。",
+            cover: "assets/images/tashijie/render-web.jpg",
+            href: "projects/tashijie.html",
+            alt: "踏世界三维 IP 渲染图",
+          },
+          shadowPlay: {
+            status: "published",
+            title: "披影",
+            meta: "三人团队项目 / 交互设计",
+            role: "交互设计 / 游戏体验 / 视觉制作",
+            description:
+              "将传统皮影叙事与体感交互结合，设计兼具解谜氛围与参与体验的互动装置。",
+            cover: "assets/images/shadow-play/scene-gate-web.jpg",
+            href: "projects/shadow-play-game.html",
+            alt: "披影交互游戏场景视觉",
+          },
+          whiteCrown: {
+            status: "draft",
+            title: "WHITE CROWN STATION",
+            description: "持续迭代中的个人互动叙事网页项目。",
+            cover: "assets/images/white-crown-station/terminal-home-web.jpg",
+            href: "projects/white-crown-station.html",
+            alt: "WHITE CROWN STATION 主终端界面",
+          },
+          finnia: {
+            status: "draft",
+            title: "芬尼亚传奇",
+            englishTitle: "FENIAN LEGEND",
+            type: "场景概念设计",
+            description: "围绕自然侵蚀、生态遗迹与模块化空间展开的场景概念设计项目。",
+            cover: "assets/images/finnia/finnia-overview-web.jpg",
+            href: "projects/finnia-legend.html",
+            alt: "芬尼亚传奇场景概念设计总览图",
+          },
+          motionPoster: {
+            status: "draft",
+            title: "其他动效作品",
+            description: "动态图形、动态海报与短片视觉表达练习。",
+            cover: "assets/images/zhu-duo/poster-web.jpg",
+            href: "",
+            alt: "其他动效作品海报视觉",
+          },
+          aigcShortDrama: {
+            status: "published",
+            featured: true,
+            order: 2,
+            title: "凝视者",
+            eyebrow: "AI短剧",
+            meta: "三集试播概念验证 / 系统UI / 叙事设计",
+            role: "叙事设计 / 系统UI / 动效合成",
+            type: "AI短剧",
+            statusText: "三集试播概念验证",
+            description: "双男主被卷入一场由观众投票和系统判定共同控制的生存直播。",
+            shortDescription: "双男主被卷入一场由观众投票和系统判定共同控制的生存直播。",
+            cover: "public/images/observation/hero/hero-cover.png",
+            href: "projects/aigc-short-drama.html",
+            alt: "凝视者 AI短剧试播主视觉",
+            badge: "三集试播",
+            abilities: ["叙事设计", "系统UI", "AI视频", "动效合成"],
+          },
+        },
+        featuredProjectIds: ["medicalMg", "aigcShortDrama", "tashijie", "shadowPlay"],
+        otherProjectIds: ["finnia", "whiteCrown", "aigcShortDrama", "motionPoster"],
+        aiTools: [
+          {
+            name: "ChatGPT",
+            usage: "内容整理、文案拆解、创意讨论与项目复盘",
+            keywords: ["内容结构", "创意讨论", "复盘整理"],
+          },
+          {
+            name: "Codex",
+            usage: "作品集网页开发、前端功能实现与迭代辅助",
+            keywords: ["网页原型", "前端实现", "迭代辅助"],
+          },
+          {
+            name: "即梦AI / 可灵AI",
+            usage: "视觉概念探索、镜头测试与AI视频生成",
+            keywords: ["概念探索", "镜头测试", "视频生成"],
+          },
+          {
+            name: "Adobe Firefly",
+            usage: "图像扩展、素材生成与局部视觉处理",
+            keywords: ["图像扩展", "素材生成", "局部处理"],
+          },
+        ],
+      };
+
+      function createImage(project, eager = false) {
+        return `
+          <span class="project-image-wrap">
+            ${project.badge ? `<span class="project-media-badge">${project.badge}</span>` : ""}
+            <img src="${project.cover}" alt="${project.alt}" ${eager ? "" : 'loading="lazy"'} onerror="this.closest('.project-image-wrap').classList.add('is-missing')" />
+            <span class="home-image-fallback">封面未加载</span>
+          </span>
+        `;
+      }
+
+      function isPublished(id) {
+        return siteConfig.projects[id]?.status === "published";
+      }
+
+      function createProjectLink(project, className, eager = false) {
+        const tagName = project.href ? "a" : "article";
+        const href = project.href ? ` href="${project.href}"` : "";
+        return `
+          <${tagName} class="${className}"${href}>
+            ${createImage(project, eager)}
+            <div class="featured-project-copy">
+              ${project.eyebrow ? `<p class="project-eyebrow">${project.eyebrow}</p>` : ""}
+              <h3>${project.title}</h3>
+              ${project.englishTitle ? `<p class="project-english">${project.englishTitle}</p>` : ""}
+              ${project.meta ? `<p class="project-tags">${project.meta}</p>` : ""}
+              <p>${project.shortDescription || project.description}</p>
+              ${project.abilities ? `<div class="project-ability-list">${project.abilities.map((item) => `<span>${item}</span>`).join("")}</div>` : ""}
+              ${project.href ? '<span class="project-cta">查看项目 <span aria-hidden="true">→</span></span>' : ""}
+              ${project.stats ? `<div class="project-stat-line">${project.stats.map((item) => `<span>${item}</span>`).join("")}</div>` : ""}
+            </div>
+          </${tagName}>
+        `;
+      }
+
+      function renderCarousel() {
+        const track = document.querySelector("[data-carousel-track]");
+        if (!track) return;
+        track.innerHTML = siteConfig.carouselProjects
+          .filter(isPublished)
+          .map((id, index) => {
+            const project = siteConfig.projects[id];
+            return `
+              <figure class="carousel-slide${index === 0 ? " is-active" : ""}">
+                <img src="${project.cover}" alt="${project.alt}" ${index === 0 ? "" : 'loading="lazy"'} />
+                <figcaption>
+                  <span>${project.title}</span>
+                  <small>${project.role}</small>
+                </figcaption>
+              </figure>
+            `;
+          })
+          .join("");
+      }
+
+      function renderSkills() {
+        const skillList = document.querySelector("[data-skill-list]");
+        if (!skillList) return;
+        skillList.innerHTML = siteConfig.skills
+          .map(
+            (skill, index) => `
+              <article>
+                <span>${String(index + 1).padStart(2, "0")}</span>
+                <h3>${skill.title}</h3>
+                <p>${skill.tools}</p>
+                <p class="skill-project">代表项目：${skill.representative}</p>
+              </article>
+            `,
+          )
+          .join("");
+      }
+
+      function renderFeaturedProjects() {
+        const container = document.querySelector("[data-featured-projects]");
+        if (!container) return;
+        const [primaryId, spotlightId, ...secondaryIds] = siteConfig.featuredProjectIds.filter(isPublished);
+        const primary = siteConfig.projects[primaryId];
+        if (!primary) {
+          container.innerHTML = "";
+          return;
+        }
+        const spotlight = siteConfig.projects[spotlightId];
+        container.innerHTML = `
+          ${createProjectLink(primary, "featured-project is-primary", true)}
+          ${spotlight ? createProjectLink(spotlight, "featured-project is-spotlight") : ""}
+          <div class="secondary-project-grid">
+            ${secondaryIds
+              .map((id) => createProjectLink(siteConfig.projects[id], "featured-project is-secondary"))
+              .join("")}
+          </div>
+        `;
+      }
+
+      function renderOtherWorks() {
+        const container = document.querySelector("[data-other-works]");
+        const section = document.querySelector("[data-other-work-section]");
+        if (!container) return;
+        const publishedProjects = siteConfig.otherProjectIds
+          .filter((id) => !siteConfig.featuredProjectIds.includes(id))
+          .map((id) => siteConfig.projects[id])
+          .filter((project) => project?.status === "published");
+
+        if (!publishedProjects.length) {
+          if (section) section.hidden = true;
+          container.innerHTML = "";
+          return;
+        }
+
+        if (section) section.hidden = false;
+
+        container.innerHTML = publishedProjects
+          .map((project) => {
+            const tagName = project.href ? "a" : "article";
+            const href = project.href ? ` href="${project.href}"` : "";
+            return `
+              <${tagName}${href} class="other-work-feature">
+                ${createImage(project)}
+                <div>
+                  <h3>${project.title}</h3>
+                  ${project.englishTitle ? `<p class="other-work-english">${project.englishTitle}</p>` : ""}
+                  ${project.type ? `<p class="other-work-type">${project.type}</p>` : ""}
+                  <p>${project.description}</p>
+                  ${project.href ? '<span class="project-cta">查看项目 <span aria-hidden="true">→</span></span>' : ""}
+                </div>
+              </${tagName}>
+            `;
+          })
+          .join("");
+      }
+
+      function renderAiTools() {
+        const container = document.querySelector("[data-ai-tools]");
+        if (!container) return;
+        container.innerHTML = siteConfig.aiTools
+          .map(
+            (tool) => `
+              <article class="ai-tool-item">
+                <h3>${tool.name}</h3>
+                <p>${tool.usage}</p>
+                <div class="ai-keywords" aria-label="${tool.name} 对应能力关键词">
+                  ${tool.keywords.map((keyword) => `<span>${keyword}</span>`).join("")}
+                </div>
+              </article>
+            `,
+          )
+          .join("");
+      }
+
+      function getResumePath() {
+        return window.location.protocol === "file:" ? siteConfig.contact.resumeLocalPath : siteConfig.contact.resumeDeployPath;
+      }
+
+      function renderContact() {
+        const contactList = document.querySelector("[data-contact-list]");
+        const resumePreviewLinks = document.querySelectorAll("[data-resume-preview]");
+        const resumeDownloadLinks = document.querySelectorAll("[data-resume-download]");
+        const { email, phone, phoneHref, resumeFilename } = siteConfig.contact;
+        const resumePath = getResumePath();
+        if (!contactList) return;
+
+        const rows = [];
+        if (email)
+          rows.push(`
+            <div>
+              <dt>邮箱</dt>
+              <dd>
+                <a href="mailto:${email}">${email}</a>
+                <button type="button" class="copy-link" data-copy-value="${email}" data-copy-label="邮箱">复制</button>
+              </dd>
+            </div>
+          `);
+        if (phone)
+          rows.push(`
+            <div>
+              <dt>电话</dt>
+              <dd>
+                <a href="tel:${phoneHref || phone.replace(/\s+/g, "")}">${phone}</a>
+                <button type="button" class="copy-link" data-copy-value="${phone}" data-copy-label="电话">复制</button>
+              </dd>
+            </div>
+          `);
+        if (resumePath)
+          rows.push(`
+            <div>
+              <dt>简历</dt>
+              <dd class="resume-links">
+                <a href="${resumePath}" target="_blank" rel="noopener noreferrer">查看简历</a>
+                <a href="${resumePath}" download="${resumeFilename}">下载简历</a>
+              </dd>
+            </div>
+          `);
+        contactList.innerHTML = rows.join("");
+
+        resumePreviewLinks.forEach((link) => {
+          if (resumePath) {
+            link.href = resumePath;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+          } else {
+            link.href = "#contact";
+          }
+        });
+        resumeDownloadLinks.forEach((link) => {
+          if (resumePath) {
+            link.href = resumePath;
+            link.setAttribute("download", resumeFilename);
+          } else {
+            link.href = "#contact";
+            link.removeAttribute("download");
+          }
+        });
+      }
+
+      function setupResumeDownloads() {
+        const { resumeFilename } = siteConfig.contact;
+
+        document.addEventListener("click", async (event) => {
+          const link = event.target.closest("[data-resume-download]");
+          if (!link || window.location.protocol === "file:") return;
+
+          event.preventDefault();
+          const href = link.getAttribute("href");
+          if (!href) return;
+
+          try {
+            const response = await fetch(href);
+            if (!response.ok) throw new Error(`Resume fetch failed: ${response.status}`);
+            const blob = await response.blob();
+            const blobUrl = URL.createObjectURL(blob);
+            const downloadLink = document.createElement("a");
+            downloadLink.href = blobUrl;
+            downloadLink.download = resumeFilename;
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            downloadLink.remove();
+            URL.revokeObjectURL(blobUrl);
+          } catch (error) {
+            window.open(href, "_blank", "noopener,noreferrer");
+          }
+        });
+      }
+
+      function setupCopyContacts() {
+        const feedback = document.querySelector("[data-copy-feedback]");
+        let feedbackTimer;
+
+        async function copyText(value) {
+          if (navigator.clipboard?.writeText) {
+            await navigator.clipboard.writeText(value);
+            return;
+          }
+          const input = document.createElement("textarea");
+          input.value = value;
+          input.setAttribute("readonly", "");
+          input.style.position = "fixed";
+          input.style.opacity = "0";
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand("copy");
+          input.remove();
+        }
+
+        document.addEventListener("click", async (event) => {
+          const button = event.target.closest("[data-copy-value]");
+          if (!button) return;
+          try {
+            await copyText(button.dataset.copyValue);
+            if (feedback) {
+              feedback.textContent = `已复制${button.dataset.copyLabel}`;
+              feedback.classList.add("is-visible");
+              window.clearTimeout(feedbackTimer);
+              feedbackTimer = window.setTimeout(() => {
+                feedback.textContent = "";
+                feedback.classList.remove("is-visible");
+              }, 1500);
+            }
+          } catch (error) {
+            if (feedback) {
+              feedback.textContent = "复制失败，可直接点击链接";
+              feedback.classList.add("is-visible");
+              window.clearTimeout(feedbackTimer);
+              feedbackTimer = window.setTimeout(() => {
+                feedback.textContent = "";
+                feedback.classList.remove("is-visible");
+              }, 1500);
+            }
+          }
+        });
+      }
+
+      function setupCarousel() {
+        const slides = Array.from(document.querySelectorAll(".carousel-slide"));
+        const nextButton = document.querySelector("[data-carousel-next]");
+        const prevButton = document.querySelector("[data-carousel-prev]");
+        let activeSlide = 0;
+
+        function showSlide(index) {
+          if (!slides.length) return;
+          activeSlide = (index + slides.length) % slides.length;
+          slides.forEach((slide, slideIndex) => {
+            slide.classList.toggle("is-active", slideIndex === activeSlide);
+          });
+        }
+
+        nextButton?.addEventListener("click", () => showSlide(activeSlide + 1));
+        prevButton?.addEventListener("click", () => showSlide(activeSlide - 1));
+        window.setInterval(() => showSlide(activeSlide + 1), 5200);
+      }
+
+      function setupActiveNavigation() {
+        const navLinks = Array.from(document.querySelectorAll("[data-nav-link]"));
+        const sections = navLinks
+          .map((link) => document.querySelector(link.getAttribute("href")))
+          .filter(Boolean);
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            const visible = entries
+              .filter((entry) => entry.isIntersecting)
+              .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+            if (!visible) return;
+            navLinks.forEach((link) => {
+              link.classList.toggle("is-active", link.getAttribute("href") === `#${visible.target.id}`);
+            });
+          },
+          { rootMargin: "-30% 0px -55% 0px", threshold: [0.1, 0.25, 0.5] },
+        );
+
+        sections.forEach((section) => observer.observe(section));
+      }
+
+      renderCarousel();
+      renderSkills();
+      renderFeaturedProjects();
+      renderOtherWorks();
+      renderAiTools();
+      renderContact();
+      setupCopyContacts();
+      setupResumeDownloads();
+      setupCarousel();
+      setupActiveNavigation();
+    </script>
+  </body>
+</html>
+
+
+

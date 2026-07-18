@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WHITE CROWN STATION / 白冕空间站 | 吴诺晨作品集</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand bilingual" href="../index.html">吴诺晨作品集 <span class="en">Portfolio</span></a>
+      <nav class="nav-links"><a href="../index.html#projects">项目</a></nav>
+    </header>
+
+    <main>
+      <section class="project-hero wcs-hero">
+        <div class="project-intro">
+          <p class="eyebrow bilingual">互动叙事网页原型 <span class="en">Web-based Interactive Narrative</span></p>
+          <h1 class="bilingual">白冕空间站 <span class="en">WHITE CROWN STATION</span></h1>
+          <p>
+            《WHITE CROWN STATION》是一个基于网页终端界面的互动叙事原型。项目以一座封闭空间站为叙事场景，通过论坛、私信、广播、居民档案与空间场景等模块，让玩家在探索过程中逐步发现系统异常、身份错位与隐藏在空间站中的故事线索。
+          </p>
+          <p>
+            这不是普通网页展示，也不是单纯的世界观设定整理，而是一个可被探索的叙事空间设计。
+          </p>
+        </div>
+        <img src="../assets/images/white-crown-station/terminal-home-web.jpg" alt="WHITE CROWN STATION 主终端首页截图" />
+      </section>
+
+      <section class="info-strip" aria-label="项目信息">
+        <div class="info-item">
+          <b>项目类型</b>
+          <span>互动叙事网页 / Web-based Interactive Narrative</span>
+        </div>
+        <div class="info-item">
+          <b>项目阶段</b>
+          <span>Demo 0.2 原型</span>
+        </div>
+        <div class="info-item">
+          <b>创作方向</b>
+          <span>界面叙事、ARG 感信息架构、原创世界观体验设计</span>
+        </div>
+        <div class="info-item">
+          <b>使用工具</b>
+          <span>HTML / CSS / JavaScript / AI-assisted Development</span>
+        </div>
+      </section>
+
+      <section class="content-layout">
+        <div>
+          <article class="text-block">
+            <h2 class="bilingual">创作背景 <span class="en">Background</span></h2>
+            <p>项目最初来源于我对原创角色、网络社区记忆与互动叙事形式的兴趣。早期构思更偏向世界观与角色档案整理，但在推进过程中，我逐渐意识到，单纯展示设定很难让观众真正进入这个世界。</p>
+            <p>因此，我将项目方向从“展示世界观”转向“设计一个可被探索的叙事空间”，尝试让玩家通过界面操作、信息阅读与空间访问，主动拼合对白冕空间站的认知。</p>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">设计目标 <span class="en">Design Goal</span></h2>
+            <p>本项目希望解决的问题是：如何让一个原创世界观不只是被阅读，而是被进入、被探索、被体验。</p>
+            <p>我将网页设计为一个虚拟终端系统，使玩家以“新居民”的身份进入空间站。玩家不是直接观看完整剧情，而是在点击论坛、阅读私信、接收广播、查看档案和进入观景廊的过程中，逐渐意识到空间站并不稳定，自己的身份也可能已经被系统记录、监视或改写。</p>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">核心体验路径 <span class="en">User Journey</span></h2>
+            <ol class="journey-list">
+              <li>玩家进入空间站，完成居民身份登记并获得固定居民编号。</li>
+              <li>进入主终端，浏览论坛、私信、广播与居民档案。</li>
+              <li>收到 UNKNOWN 私信邀请，前往观景廊。</li>
+              <li>看见“窗外没有地球”，回到终端后发现异常记录。</li>
+            </ol>
+            <p>这个流程的目标不是立刻展开完整主线，而是制造第一个问题：玩家开始意识到，空间站正在主动记录自己，而这些记录未必可信。</p>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">系统结构 <span class="en">System Structure</span></h2>
+            <ul class="module-list">
+              <li><b>主终端</b>：玩家进入空间站后的核心操作界面。</li>
+              <li><b>论坛 / 空间站网络</b>：呈现空间站居民之间的公共声音与群体氛围。</li>
+              <li><b>私信</b>：让角色以更近的距离接触玩家，推动事件发生。</li>
+              <li><b>广播</b>：代表系统权威，制造冷静、机械、不完全可信的叙事语气。</li>
+              <li><b>居民档案</b>：建立编号、身份与秩序感。</li>
+              <li><b>观景廊</b>：作为情绪性空间，制造玩家对世界真相的第一次感知。</li>
+              <li><b>身份存档</b>：让玩家的编号和姓名被系统记住，使网页从一次性浏览变成“返回空间站”。</li>
+            </ul>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">交互设计逻辑 <span class="en">Interaction Design</span></h2>
+            <p>本项目没有采用传统线性剧情播放，而是将故事拆分到不同界面模块中。玩家需要通过点击、阅读和返回来逐步获取信息。</p>
+            <p>每个模块并不只是菜单入口，而是一个叙事容器：论坛提供群体反应，私信提供角色介入，广播提供系统判断，空间场景提供情绪记忆点。我希望玩家在操作网页时产生类似“调查”的体验。</p>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">视觉风格 <span class="en">Visual Language</span></h2>
+            <p>视觉上，项目采用黑色终端、低饱和荧光色、扫描线、噪点、像素化界面与系统编号等元素，营造冷静、封闭、异常的空间站氛围。</p>
+            <p>整体界面尽量避免传统网页的明亮与平面化，而是模拟一个正在运行的内部系统，使玩家感觉自己不是在浏览网页，而是在访问一座空间站的终端。</p>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">迭代与取舍 <span class="en">Iteration</span></h2>
+            <p>在早期构思中，我曾计划加入更复杂的居民舱室、休息系统、NPC 互动、事件触发和角色关系系统。但在 Demo 0.2 阶段，我意识到过多功能会稀释玩家的核心体验，因此主动收束范围，将重点放在“身份建立—终端探索—异常出现”这条主路径上。</p>
+            <p>这个取舍使项目从一个庞大的世界观设想，逐渐转化为一个可以被体验、展示和继续迭代的互动叙事原型。</p>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">当前成果 <span class="en">Outcome</span></h2>
+            <p>目前项目已完成基础网页原型，包括初始进入流程、居民身份系统、主终端、论坛、私信、广播、居民档案、观景廊与本地身份存档。Demo 0.2 的重点是形成一个清晰的初次体验闭环，使玩家能够在短时间内理解空间站氛围，并通过第一个异常事件产生继续探索的动机。</p>
+          </article>
+
+          <article class="text-block wcs-access-node">
+            <p class="eyebrow bilingual">系统访问入口 <span class="en">SYSTEM ACCESS</span></p>
+            <h2 class="bilingual">在线体验 <span class="en">Live Demo</span></h2>
+            <p>本项目已部署为可在线访问的互动叙事网页原型，用户可以直接进入空间站终端进行体验。</p>
+            <a
+              class="terminal-entry"
+              href="https://white-crown-station-dp1msl8sav3a.zh-cn.edgeone.cool/?eo_token=dd60dbe642b028b628097998ed6d4c0c&eo_time=1780834386"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              进入空间站 <span>Enter White Crown Station</span>
+            </a>
+          </article>
+
+          <article class="text-block">
+            <h2 class="bilingual">项目反思 <span class="en">Reflection</span></h2>
+            <p>《WHITE CROWN STATION》对我而言不仅是一个原创世界观项目，也是一次将私人创作转化为公共体验的尝试。它让我意识到，设定本身并不会自动成为作品，真正重要的是如何通过界面、节奏、交互和信息结构，让观众愿意进入并继续探索。</p>
+            <p>在后续迭代中，我希望继续完善事件系统，使空间站从一个可以浏览的叙事网页，逐渐发展为一个会主动回应玩家、记录玩家并制造悬念的互动叙事空间。</p>
+          </article>
+        </div>
+
+        <div class="gallery wcs-gallery">
+          <section class="gallery-section">
+            <h2 class="bilingual">项目主视觉 <span class="en">Hero Image</span></h2>
+            <figure class="wide-figure">
+              <img src="../assets/images/white-crown-station/terminal-home-web.jpg" alt="WHITE CROWN STATION 主终端首页" />
+              <figcaption>主终端：项目标题、居民编号、广播信息与系统模块入口共同构成玩家进入空间站后的核心界面。</figcaption>
+            </figure>
+          </section>
+
+          <section class="gallery-section">
+            <h2 class="bilingual">系统模块展示 <span class="en">System Modules</span></h2>
+            <div class="image-grid">
+              <figure class="wide-figure">
+                <img src="../assets/images/white-crown-station/private-message-web.jpg" alt="WHITE CROWN STATION 私信页面" />
+                <figcaption>私信：承担角色靠近与事件推进，让玩家感到自己正在被某些居民或未知对象联系。</figcaption>
+              </figure>
+              <figure class="wide-figure">
+                <img src="../assets/images/white-crown-station/station-network-web.jpg" alt="WHITE CROWN STATION 空间站网络页面" />
+                <figcaption>空间站网络：承担论坛与公共网络功能，呈现群体声音、公共信息与空间站内部秩序。</figcaption>
+              </figure>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p><a href="../index.html">返回首页</a></p>
+    </footer>
+  </body>
+</html>

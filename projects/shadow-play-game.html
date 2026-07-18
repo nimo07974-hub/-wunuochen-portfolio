@@ -1,0 +1,485 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>皮影交互游戏 | 吴诺晨作品集</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand bilingual" href="../index.html">吴诺晨作品集 <span class="en">Portfolio</span></a>
+      <nav class="nav-links"><a href="../index.html#selected-projects">项目</a></nav>
+    </header>
+
+    <main class="case-page shadow-case">
+      <section class="case-hero shadow-hero">
+        <div>
+          <p class="eyebrow bilingual">传统文化互动设计 / 动作识别 / Unity / 交互体验 <span class="en">Interactive Game Experience</span></p>
+          <h1 class="bilingual">皮影交互游戏 <span class="en">Shadow Play Interaction</span></h1>
+          <p class="case-intro">
+            本项目以中国传统皮影艺术为设计基础，尝试结合数字技术与互动体验，将传统观看式文化转化为可参与的游戏体验。
+          </p>
+        </div>
+        <div data-hero-video></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="showcase-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Project Showcase</p>
+          <h2 id="showcase-title">项目演示</h2>
+          <p>展示皮影角色控制、交互流程与游戏体验。</p>
+        </div>
+        <div class="showcase-video" data-showcase-video></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="overview-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Overview</p>
+          <h2 id="overview-title">项目概览</h2>
+        </div>
+        <div class="project-facts shadow-facts" data-overview-list></div>
+      </section>
+
+      <section class="case-section split-section" aria-labelledby="background-title">
+        <div>
+          <p class="eyebrow">Background</p>
+          <h2 id="background-title">项目背景</h2>
+          <p>
+            皮影作为中国传统表演艺术，具有独特的视觉语言，但传统观看方式限制了用户参与。
+          </p>
+          <p>
+            本项目希望通过互动技术降低体验门槛，让用户从观看者转变为参与者。
+          </p>
+        </div>
+        <figure class="reference-card">
+          <img src="../assets/images/shadow-play/culture-shadow-figure-01-web.jpg" alt="传统皮影造型与纹样参考" loading="lazy" />
+          <figcaption>传统皮影造型、镂空纹样与角色轮廓参考。</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-section" aria-labelledby="goals-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Design Goal</p>
+          <h2 id="goals-title">设计目标</h2>
+        </div>
+        <div class="goal-grid" data-goal-list></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="process-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Design Process</p>
+          <h2 id="process-title">设计过程</h2>
+        </div>
+        <div class="process-step-grid" data-process-list></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="tech-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Implementation</p>
+          <h2 id="tech-title">技术实现</h2>
+          <p>本项目采用基于动作识别技术的互动体验设计，重点在于动作输入、角色反馈与游戏流程之间的体验组织。</p>
+        </div>
+        <div class="tech-tags" data-tech-tags></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="gallery-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Outcome Gallery</p>
+          <h2 id="gallery-title">成果展示</h2>
+        </div>
+        <div class="case-gallery" data-gallery-list></div>
+      </section>
+
+      <section class="case-section summary-section" aria-labelledby="summary-title">
+        <p class="eyebrow">Reflection</p>
+        <h2 id="summary-title">项目总结</h2>
+        <p>
+          通过传统文化元素与互动技术结合，本项目探索了非遗内容年轻化表达的可能性。未来可进一步优化动作识别准确度，并扩展更多互动内容。
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p><a href="../index.html">返回首页</a></p>
+    </footer>
+
+    <div class="image-modal shadow-image-modal" data-image-modal aria-hidden="true">
+      <div class="video-modal__backdrop" data-image-modal-close></div>
+      <figure class="image-modal__panel" role="dialog" aria-modal="true" aria-labelledby="image-modal-title">
+        <button class="video-modal__close" type="button" data-image-modal-close aria-label="关闭图片">×</button>
+        <img src="" alt="" data-image-modal-img />
+        <figcaption>
+          <strong id="image-modal-title" data-image-modal-title></strong>
+          <span data-image-modal-caption></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <script>
+      const shadowPlayAssets = {
+        video: {
+          title: "皮影交互游戏演示",
+          src: "/public/video/shadow-play-demo.mp4",
+          poster: "/public/images/shadow-cover.jpg",
+          caption: "展示皮影角色控制、交互流程与游戏体验。",
+        },
+        overview: [
+          ["项目类型", "传统文化互动设计 / 游戏体验"],
+          ["关键词", "皮影戏、非遗、动作识别、互动叙事"],
+          ["核心技术", "Unity、姿态识别、交互反馈"],
+          ["AI辅助工作流", "生成式AI概念探索、场景与道具素材生成、图像筛选与二次编辑"],
+          ["个人职责", "负责视觉设计、交互设计、项目展示与部分制作。"],
+        ],
+        goals: [
+          {
+            number: "01",
+            title: "文化转译",
+            text: "提取皮影造型、色彩和舞台元素，建立数字化视觉语言。",
+          },
+          {
+            number: "02",
+            title: "互动体验",
+            text: "探索动作输入与角色反馈之间的关系，提高用户参与感。",
+          },
+          {
+            number: "03",
+            title: "游戏化表达",
+            text: "通过任务和互动机制，让传统文化形成新的体验方式。",
+          },
+        ],
+        process: {
+          journey: {
+            title: "前期用户旅程与体验机会点",
+            english: "Early User Journey & Opportunity Mapping",
+            text: "围绕用户从线上接触展览、现场参与互动到后续分享的完整路径，梳理行为、想法、痛点、机会点与情绪变化。",
+            image: "../assets/images/shadow-play/research-user-journey-web.jpg",
+          },
+          analysis: {
+            title: "前期用户旅程与机会点",
+            text: [
+              "项目前期以“皮影戏主题光影交互展”为设想，围绕年轻观展用户，梳理其从线上接触展览信息、到达现场、参与互动、拍照分享及后续文化消费的完整体验路径。",
+              "分析发现，用户在观展过程中可能面临信息分散、空间导览不清、互动装置学习成本较高、反馈不明确以及长时间观展产生疲劳等问题。因此，早期方案曾设想通过线上预约与预览、现场路线引导、低门槛动作触发、即时视觉反馈和互动分享机制，构建较完整的展览体验。",
+            ],
+          },
+          insights: [
+            {
+              number: "01",
+              title: "降低进入门槛",
+              text: "用户需要快速理解展览内容、互动方式和体验起点，避免因为缺少说明而放弃操作。",
+            },
+            {
+              number: "02",
+              title: "强化动作反馈",
+              text: "踩踏、挥手和触碰等自然动作需要获得即时、明确的视觉或声音反馈，使用户确认自己的行为正在影响体验。",
+            },
+            {
+              number: "03",
+              title: "建立参与感与叙事感",
+              text: "互动不应停留在短暂触发特效，而应通过任务、谜题和场景变化，让用户感到自己正在进入并推进一个皮影故事。",
+            },
+          ],
+          scopeShift: {
+            title: "从展览方案到交互游戏",
+            english: "From Exhibition Concept to Interactive Game",
+            left: {
+              title: "早期完整展览设想",
+              text: "线上服务、展厅导览、空间装置、多人交互和内容传播共同构成完整体验系统。",
+            },
+            right: {
+              title: "最终交互游戏原型",
+              text: "以单一场景和任务流程为核心，集中验证动作输入、反馈机制与叙事推进。",
+            },
+            text: [
+              "在进一步评估实现条件后，团队发现早期方案同时涉及线上服务、展厅导览、空间装置、多人交互和内容传播，项目范围较大，对场地、硬件、动作识别稳定性及开发周期都有较高要求。",
+              "为了在有限时间内完成一个可运行、可展示的交互原型，项目范围从完整的皮影主题互动展，收敛为以单一场景和任务流程为核心的交互游戏。",
+              "最终方案保留了前期研究中最重要的体验原则：低学习成本的动作输入、明确的交互反馈、渐进式任务引导，以及让用户从“观看皮影”转变为“参与皮影故事”的体验目标。",
+            ],
+            emphasis: "这一转向并非放弃前期方案，而是将原本分散在完整展览系统中的体验洞察，压缩到一个能够被实际验证的核心游戏流程中。",
+          },
+          support: [
+            {
+              title: "视觉设计",
+              text: "角色、场景与界面风格的统一设计。",
+              image: "../assets/images/shadow-play/scene-gate-web.jpg",
+            },
+            {
+              title: "交互实现",
+              text: "动作识别方式与交互反馈逻辑参考。",
+              image: "../assets/images/shadow-play/case-motion-capture-web.jpg",
+            },
+            {
+              title: "机制补充",
+              text: "舞台机关、任务推进与视觉要素补充。",
+              image: "../assets/images/shadow-play/puzzle-stage-board-web.jpg",
+            },
+          ],
+        },
+        aiWorkflow: {
+          title: "AI辅助视觉创作",
+          english: "AI-assisted Visual Creation",
+          text:
+            "在视觉制作过程中，项目将生成式AI作为辅助工具，应用于皮影风格探索、场景氛围测试、角色与道具概念生成，以及部分背景和视觉素材的快速迭代。团队对生成结果进行筛选、重组、修整与风格统一，并结合实际游戏流程重新调整构图、色彩和画面细节，使素材服务于整体叙事与交互体验，而非直接使用未经处理的生成结果。",
+        },
+        techTags: ["Unity", "动作识别", "交互逻辑", "游戏开发"],
+        gallery: [
+          {
+            title: "游戏场景",
+            caption: "入口场景与皮影式光影氛围。",
+            image: "../assets/images/shadow-play/scene-gate-web.jpg",
+          },
+          {
+            title: "场景设计",
+            caption: "庭院空间与探索路径设计。",
+            image: "../assets/images/shadow-play/scene-courtyard-web.jpg",
+          },
+          {
+            title: "谜题设计",
+            caption: "舞台棋盘与任务机制视觉化。",
+            image: "../assets/images/shadow-play/puzzle-stage-board-web.jpg",
+          },
+          {
+            title: "道具设计",
+            caption: "相机、木箱、锁具等解谜道具。",
+            image: "../assets/images/shadow-play/prop-box-web.jpg",
+          },
+          {
+            title: "成果画面",
+            caption: "箱中皮影与最终线索呈现。",
+            image: "../assets/images/shadow-play/final-box-web.jpg",
+          },
+          {
+            title: "角色方向",
+            caption: "后续关卡中的怪物与角色设定方向。",
+            image: "../assets/images/shadow-play/monster-design-web.jpg",
+          },
+        ],
+      };
+
+      function resolvePublicAsset(src) {
+        if (!src || !src.startsWith("/")) return src;
+        return window.location.protocol === "file:" ? `../public${src}` : src;
+      }
+
+      function getVideoType(src) {
+        const extension = src.split(".").pop().toLowerCase();
+        if (extension === "mov") return "video/quicktime";
+        if (extension === "webm") return "video/webm";
+        return "video/mp4";
+      }
+
+      function ProjectVideo(video, options = {}) {
+        const videoSrc = resolvePublicAsset(video.src);
+        const posterSrc = resolvePublicAsset(video.poster);
+        const videoType = getVideoType(video.src);
+        return `
+          <article class="project-video ${options.compact ? "is-compact" : ""}">
+            <div class="video-frame video-poster-card" data-video-shell>
+              <video controls preload="metadata" poster="${posterSrc}" playsinline>
+                <source src="${videoSrc}" type="${videoType}" />
+                该视频暂时无法播放。
+              </video>
+              <div class="media-missing is-hidden" data-video-missing aria-hidden="true"></div>
+            </div>
+            ${options.showTitle ? `<h3>${video.title}</h3>` : ""}
+            ${video.caption ? `<p class="video-caption">${video.caption}</p>` : ""}
+          </article>
+        `;
+      }
+
+      function InfoCard([label, value]) {
+        return `<article><span>${label}</span><strong>${value}</strong></article>`;
+      }
+
+      function GoalCard(item) {
+        return `
+          <article>
+            <span>${item.number}</span>
+            <h3>${item.title}</h3>
+            <p>${item.text}</p>
+          </article>
+        `;
+      }
+
+      function escapeAttr(value) {
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/"/g, "&quot;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function ProcessCard(item) {
+        const title = escapeAttr(item.title);
+        const caption = escapeAttr(item.text);
+        const image = `
+          <img src="${item.image}" alt="${title}" loading="lazy" />
+          ${item.zoomable ? "<span class=\"zoom-hint\">点击放大</span>" : ""}
+        `;
+        return `
+          <article class="${item.type === "featured" ? "is-featured" : "is-support"}">
+            ${
+              item.zoomable
+                ? `<button class="process-image-button" type="button" data-image-zoom data-src="${item.image}" data-title="${title}" data-caption="${caption}" aria-label="放大查看${title}">${image}</button>`
+                : `<div class="process-image-frame">${image}</div>`
+            }
+            <h3>${item.title}</h3>
+            <p>${item.text}</p>
+          </article>
+        `;
+      }
+
+      function ProcessJourney(item) {
+        const title = escapeAttr(item.title);
+        const caption = escapeAttr(item.text);
+        return `
+          <article class="journey-feature">
+            <div>
+              <p class="eyebrow">${item.english}</p>
+              <h3>${item.title}</h3>
+            </div>
+            <figure>
+              <button class="journey-image-button" type="button" data-image-zoom data-src="${item.image}" data-title="${title}" data-caption="${caption}" aria-label="放大查看${title}">
+                <img src="${item.image}" alt="${title}" loading="lazy" />
+                <span class="zoom-hint">点击放大</span>
+              </button>
+              <figcaption>${item.text}</figcaption>
+            </figure>
+          </article>
+        `;
+      }
+
+      function ProcessAnalysis(item) {
+        return `
+          <article class="journey-analysis">
+            <h3>${item.title}</h3>
+            ${item.text.map((paragraph) => `<p>${paragraph}</p>`).join("")}
+          </article>
+        `;
+      }
+
+      function InsightCard(item) {
+        return `
+          <article>
+            <span>${item.number}</span>
+            <h3>${item.title}</h3>
+            <p>${item.text}</p>
+          </article>
+        `;
+      }
+
+      function ScopeShiftBlock(item) {
+        return `
+          <article class="scope-shift">
+            <div class="scope-shift__intro">
+              <p class="eyebrow">${item.english}</p>
+              <h3>${item.title}</h3>
+            </div>
+            <div class="scope-shift__diagram">
+              <div>
+                <strong>${item.left.title}</strong>
+                <p>${item.left.text}</p>
+              </div>
+              <span aria-hidden="true">范围收敛 →</span>
+              <div>
+                <strong>${item.right.title}</strong>
+                <p>${item.right.text}</p>
+              </div>
+            </div>
+            <div class="scope-shift__copy">
+              ${item.text.map((paragraph) => `<p>${paragraph}</p>`).join("")}
+              <p class="scope-shift__emphasis">${item.emphasis}</p>
+            </div>
+          </article>
+        `;
+      }
+
+      function ProcessSection(data) {
+        return `
+          ${ProcessJourney(data.journey)}
+          ${ProcessAnalysis(data.analysis)}
+          <div class="insight-row">${data.insights.map(InsightCard).join("")}</div>
+          ${ScopeShiftBlock(data.scopeShift)}
+          <div class="process-support-grid">${data.support.map(ProcessCard).join("")}</div>
+        `;
+      }
+
+      function AIWorkflowBlock(item) {
+        return `
+          <article class="ai-workflow-note">
+            <p class="eyebrow">${item.english}</p>
+            <h3>${item.title}</h3>
+            <p>${item.text}</p>
+          </article>
+        `;
+      }
+
+      function GalleryItem(item) {
+        return `
+          <figure>
+            <img src="${item.image}" alt="${item.title}" loading="lazy" />
+            <figcaption>
+              <strong>${item.title}</strong>
+              <span>${item.caption}</span>
+            </figcaption>
+          </figure>
+        `;
+      }
+
+      function openImageModal({ src, title, caption }) {
+        const modal = document.querySelector("[data-image-modal]");
+        const image = modal.querySelector("[data-image-modal-img]");
+        image.src = src;
+        image.alt = title || caption || "项目图片";
+        modal.querySelector("[data-image-modal-title]").textContent = title || "项目图片";
+        modal.querySelector("[data-image-modal-caption]").textContent = caption || "";
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+      }
+
+      function closeImageModal() {
+        const modal = document.querySelector("[data-image-modal]");
+        const image = modal.querySelector("[data-image-modal-img]");
+        modal.setAttribute("aria-hidden", "true");
+        image.removeAttribute("src");
+        image.alt = "";
+        document.body.classList.remove("modal-open");
+      }
+
+      function installImageZoom() {
+        document.querySelectorAll("[data-image-zoom]").forEach((button) => {
+          button.addEventListener("click", () => openImageModal(button.dataset));
+        });
+        document.querySelectorAll("[data-image-modal-close]").forEach((target) => target.addEventListener("click", closeImageModal));
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && document.querySelector("[data-image-modal]").getAttribute("aria-hidden") === "false") closeImageModal();
+        });
+      }
+
+      function installVideoErrorFallback() {
+        document.querySelectorAll("[data-video-shell]").forEach((shell) => {
+          const video = shell.querySelector("video");
+          const missing = shell.querySelector("[data-video-missing]");
+
+          video.addEventListener("error", () => {
+            video.remove();
+            shell.hidden = true;
+          });
+        });
+      }
+
+      document.querySelector("[data-hero-video]").innerHTML = ProjectVideo(shadowPlayAssets.video, { compact: true });
+      document.querySelector("[data-showcase-video]").innerHTML = ProjectVideo(shadowPlayAssets.video, { showTitle: true });
+      document.querySelector("[data-overview-list]").innerHTML = shadowPlayAssets.overview.map(InfoCard).join("");
+      document.querySelector("[data-goal-list]").innerHTML = shadowPlayAssets.goals.map(GoalCard).join("");
+      document.querySelector("[data-process-list]").innerHTML =
+        ProcessSection(shadowPlayAssets.process) + AIWorkflowBlock(shadowPlayAssets.aiWorkflow);
+      document.querySelector("[data-tech-tags]").innerHTML = shadowPlayAssets.techTags.map((tag) => `<span>${tag}</span>`).join("");
+      document.querySelector("[data-gallery-list]").innerHTML = shadowPlayAssets.gallery.map(GalleryItem).join("");
+      installVideoErrorFallback();
+      installImageZoom();
+    </script>
+  </body>
+</html>
+
+

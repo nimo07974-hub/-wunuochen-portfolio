@@ -1,0 +1,587 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>医学科普 MG 动画系列 | 吴诺晨作品集</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand bilingual" href="../index.html">吴诺晨作品集 <span class="en">Portfolio</span></a>
+      <nav class="nav-links"><a href="../index.html#selected-projects">项目</a></nav>
+    </header>
+
+    <main class="case-page medical-case">
+      <section class="case-hero">
+        <div>
+          <p class="eyebrow bilingual">真实委托 / 独立完成 / After Effects / 医学科普 <span class="en">Commissioned Motion Design</span></p>
+          <h1 class="bilingual">医学科普 MG 动画系列 <span class="en">Medical MG Animation</span></h1>
+          <p class="case-intro">
+            受医院科室委托，独立制作红斑狼疮与类风湿主题的系列医学科普 MG 动画，用于线上健康知识传播。项目重点是将专业医学信息拆分为清晰易懂的内容层级，并通过图形、字幕、角色和动画节奏降低观看门槛。
+          </p>
+        </div>
+        <div class="project-facts">
+          <article>
+            <span>项目类型</span>
+            <strong>医院科室真实委托</strong>
+          </article>
+          <article>
+            <span>项目规模</span>
+            <strong data-total-summary>2 个疾病主题 / 统计中</strong>
+          </article>
+          <article>
+            <span>个人职责</span>
+            <strong>信息整理、分镜、视觉设计、MG 动画、字幕与后期输出</strong>
+          </article>
+          <article>
+            <span>使用工具</span>
+            <strong>After Effects、Premiere Pro、Photoshop</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="case-section" aria-labelledby="featured-video-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Video Output</p>
+          <h2 id="featured-video-title">精选成片</h2>
+        </div>
+        <div class="featured-video-grid" data-featured-videos></div>
+      </section>
+
+      <section class="case-section series-library" aria-labelledby="series-library-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Series Library</p>
+          <h2 id="series-library-title">系列作品</h2>
+          <p>按疾病主题与内容类别整理成片，便于快速浏览系列内容与视觉表达方式。</p>
+        </div>
+
+        <div class="library-stats" data-library-stats></div>
+        <div class="library-toolbar" aria-label="系列与分类筛选">
+          <div class="filter-group" data-series-tabs></div>
+          <div class="filter-group" data-category-tabs></div>
+        </div>
+        <div class="series-grid library-grid" data-video-grid></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="process-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Design Process</p>
+          <h2 id="process-title">设计与制作过程</h2>
+        </div>
+        <div class="process-list" data-process-list></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="iteration-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Feedback & Iteration</p>
+          <h2 id="iteration-title">反馈与迭代</h2>
+          <p>根据医院科室反馈，调整医学表述准确性、字幕层级、画面节奏与重点信息呈现，完成多轮修改后交付。</p>
+        </div>
+        <div class="iteration-grid" data-iteration-list></div>
+      </section>
+
+      <section class="case-section" aria-labelledby="outcome-title">
+        <div class="case-section-heading">
+          <p class="eyebrow">Outcome</p>
+          <h2 id="outcome-title">项目成果</h2>
+        </div>
+        <div class="outcome-grid">
+          <article><span>疾病主题数量</span><strong>2 个</strong></article>
+          <article><span>视频总数</span><strong data-total-count>统计中</strong></article>
+          <article><span>单集时长范围</span><strong data-duration-range>统计中</strong></article>
+          <article><span>发布 / 使用场景</span><strong>线上健康知识传播</strong></article>
+          <article class="wide-outcome">
+            <span>个人完成范围</span>
+            <strong>除委托方提供的人物动画素材外，独立完成其余视觉设计、素材搜集、分镜、MG 动画制作、字幕和后期输出。</strong>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="video-modal" data-video-modal aria-hidden="true">
+      <div class="video-modal__backdrop" data-modal-close></div>
+      <div class="video-modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="video-modal__close" type="button" data-modal-close aria-label="关闭视频">×</button>
+        <div data-modal-content></div>
+        <div class="modal-nav">
+          <button type="button" data-modal-prev>上一条</button>
+          <button type="button" data-modal-next>下一条</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="image-modal" data-image-modal aria-hidden="true">
+      <div class="video-modal__backdrop" data-image-modal-close></div>
+      <figure class="image-modal__panel" role="dialog" aria-modal="true" aria-labelledby="image-modal-title">
+        <button class="video-modal__close" type="button" data-image-modal-close aria-label="关闭图片">×</button>
+        <img src="" alt="" data-image-modal-img />
+        <figcaption>
+          <strong id="image-modal-title" data-image-modal-title></strong>
+          <span data-image-modal-caption></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <script src="../src/data/medicalVideos.js"></script>
+    <script>
+      const medicalVideoData = window.medicalVideoLibrary || [];
+      const categories = ["全部", "疾病认知", "检查与诊断", "治疗与控制", "康复与护理", "日常管理"];
+      const seriesLabels = {
+        lupus: "红斑狼疮",
+        rheumatoid: "类风湿关节炎",
+      };
+
+      const processSections = [
+        {
+          title: "内容理解与拆分",
+          description: "从原始医学文案中梳理疾病概念、症状变化、检查流程和观看顺序，将专业信息拆分为适合短视频理解的章节。",
+          images: [
+            {
+              src: "/public/images/medical-mg/process/01-medical-script.png",
+              alt: "原始医学文案截图",
+              caption: "原始医学文案：用于理解医学内容并拆分信息层级。",
+              fit: "contain",
+            },
+          ],
+        },
+        {
+          title: "素材整理与画面搭建",
+          description: "整理医学插图、人物、场景和图形素材，并在 AE 中拆分人物部件与图层关系，为后续动作和镜头组织做准备。",
+          images: [
+            {
+              src: "/public/images/medical-mg/process/03-character-layers.png",
+              alt: "After Effects 人物部件拆分与图层结构截图",
+              caption: "人物部件拆分：在 After Effects 中整理角色图层和可动画部件。",
+              fit: "contain",
+            },
+            {
+              src: "/public/images/medical-mg/process/02-asset-library.png",
+              alt: "医学插图、人物、场景和图形素材文件夹截图",
+              caption: "素材库：医学插图、人物、场景和图形文件的分类整理。",
+              fit: "contain",
+              size: "small",
+            },
+          ],
+        },
+        {
+          title: "动画制作",
+          description: "在 After Effects 中完成合成搭建、关键帧节奏、图层时间关系和字幕同步，使医学信息通过动态图形逐步展开。",
+          images: [
+            {
+              src: "/public/images/medical-mg/process/04-ae-timeline.png",
+              alt: "After Effects 合成、关键帧和图层时间轴截图",
+              caption: "AE 时间轴：合成、关键帧和多层素材的时间组织。",
+              fit: "contain",
+              enlargeable: true,
+            },
+          ],
+        },
+        {
+          title: "后期整合与输出",
+          description: "在剪映中整合字幕、画面和音频，检查信息节奏、语音对应和最终输出版本，使成片适合线上健康知识传播。",
+          images: [
+            {
+              src: "/public/images/medical-mg/process/05-editing-timeline.png",
+              alt: "剪映中的字幕、画面和音频时间轴截图",
+              caption: "剪映时间轴：字幕、画面和音频的后期整合。",
+              fit: "contain",
+              enlargeable: true,
+            },
+          ],
+        },
+      ];
+
+      const iterationCases = [
+        {
+          title: "反馈与版本迭代",
+          description: "根据科室反馈持续调整医学表述、画面节奏和重点呈现，同一视频保留初版、2.0 与 3.0 等多个版本，便于核对修改方向。",
+          images: [
+            {
+              src: "/public/images/medical-mg/process/06-version-iteration.png",
+              alt: "同一视频初版、2.0 和 3.0 文件截图",
+              caption: "版本文件：同一视频的初版、2.0 和 3.0 迭代记录。",
+              fit: "contain",
+            },
+          ],
+        },
+      ];
+
+      let activeSeries = "lupus";
+      let activeCategory = "全部";
+      let currentList = [];
+      let modalIndex = 0;
+
+      function resolvePublicAsset(src) {
+        if (!src || !src.startsWith("/")) return src;
+        return window.location.protocol === "file:" ? `../public${src}` : src;
+      }
+
+      function escapeAttr(value) {
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/"/g, "&quot;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+
+      function createMissingNotice() {
+        return `<div class="media-missing" aria-hidden="true"></div>`;
+      }
+
+      function durationText(video) {
+        return video.duration ? video.duration : "";
+      }
+
+      function durationToSeconds(duration) {
+        if (!duration || !/^\d+:\d{2}$/.test(duration)) return null;
+        const [minutes, seconds] = duration.split(":").map(Number);
+        return minutes * 60 + seconds;
+      }
+
+      function formatMinuteRange(secondsList) {
+        if (!secondsList.length) return "按单条视频显示";
+        const minMinutes = Math.max(1, Math.round(Math.min(...secondsList) / 60));
+        const maxMinutes = Math.max(minMinutes, Math.round(Math.max(...secondsList) / 60));
+        return `约 ${minMinutes}-${maxMinutes} 分钟`;
+      }
+
+      function posterMarkup(video) {
+        if (!video.posterSrc) {
+          return `<span class="thumb-empty" aria-hidden="true"></span>`;
+        }
+        return `<img src="${resolvePublicAsset(video.posterSrc)}" alt="${escapeAttr(video.title)}封面" loading="lazy" data-fallback-poster />`;
+      }
+
+      function FeaturedVideo(video) {
+        const videoSrc = resolvePublicAsset(video.videoSrc);
+        const posterAttr = video.posterSrc ? ` poster="${resolvePublicAsset(video.posterSrc)}"` : "";
+        const durationRow = durationText(video) ? `<div><dt>时长</dt><dd>${durationText(video)}</dd></div>` : "";
+        return `
+          <article class="featured-video">
+            <div class="video-copy">
+              <h3>${video.title}</h3>
+              <dl>
+                <div><dt>视频主题</dt><dd>${seriesLabels[video.series]}</dd></div>
+                <div><dt>内容分类</dt><dd>${video.category}</dd></div>
+                ${durationRow}
+                <div><dt>我的职责</dt><dd>信息整理、视觉设计、MG 动画制作、字幕和后期输出</dd></div>
+              </dl>
+              <p>${video.description}</p>
+            </div>
+            <div>
+              <div class="video-frame" data-video-frame data-src="${videoSrc}">
+                <video controls preload="metadata" playsinline${posterAttr}>
+                  <source src="${videoSrc}" type="video/mp4" />
+                  该视频暂时无法播放。
+                </video>
+                <div class="media-missing is-hidden" data-video-missing>${createMissingNotice()}</div>
+              </div>
+              <p class="video-caption">医学科普 / ${seriesLabels[video.series]}主题 / 独立完成 MG 动画制作。</p>
+            </div>
+          </article>
+        `;
+      }
+
+      function VideoCard(video) {
+        const seriesClass = video.series === "lupus" ? "is-lupus" : "is-rheumatoid";
+        const title = escapeAttr(video.title);
+        const durationBadge = durationText(video) ? `<span class="cover-duration">${durationText(video)}</span>` : "";
+        const canPlay = Boolean(video.videoSrc && video.playable !== false);
+        const cardTag = canPlay ? "button" : "article";
+        const cardAttrs = canPlay
+          ? `type="button" data-video-id="${video.id}"`
+          : `aria-label="${title}"`;
+        const hoverPreview = canPlay
+          ? `<video class="hover-preview" muted playsinline loop preload="none" data-preview-src="${resolvePublicAsset(video.videoSrc)}"></video>`
+          : "";
+        const actionText = canPlay ? `<em>播放视频 <span aria-hidden="true">→</span></em>` : "";
+        return `
+          <${cardTag} class="video-card library-card${canPlay ? "" : " is-static"}" ${cardAttrs} title="${title}">
+            <span class="thumb-frame preview-frame">
+              ${posterMarkup(video)}
+              ${hoverPreview}
+              <span class="cover-series-badge ${seriesClass}">${seriesLabels[video.series]}系列</span>
+              ${durationBadge}
+              ${canPlay ? `<span class="preview-badge">正在预览</span>` : ""}
+            </span>
+            <span class="video-card__meta">${seriesLabels[video.series]} / ${video.category}</span>
+            <strong title="${title}">${video.title}</strong>
+            ${actionText}
+          </${cardTag}>
+        `;
+      }
+
+      function ProcessFigure(image) {
+        const src = resolvePublicAsset(image.src);
+        const fitClass = image.fit === "contain" ? "is-contain" : "is-cover";
+        const sizeClass = image.size === "small" ? "is-small" : "";
+        const alt = escapeAttr(image.alt || image.caption || "制作过程截图");
+        const caption = escapeAttr(image.caption || "");
+        const imageMarkup = `<img src="${src}" alt="${alt}" loading="lazy" data-fallback-poster />`;
+
+        return `
+          <figure class="process-figure ${fitClass} ${sizeClass}">
+            ${
+              image.enlargeable
+                ? `<button class="process-zoom" type="button" data-image-zoom data-src="${src}" data-title="${alt}" data-caption="${caption}" aria-label="放大查看${alt}">${imageMarkup}<span>点击放大</span></button>`
+                : imageMarkup
+            }
+            <figcaption>${image.caption}</figcaption>
+          </figure>
+        `;
+      }
+
+      function ProcessSection(section) {
+        const images = section.images || [
+          {
+            src: section.image,
+            alt: section.alt,
+            caption: section.alt,
+          },
+        ];
+        return `
+          <article class="process-item">
+            <div class="process-media ${images.length > 1 ? "has-multiple" : ""}">
+              ${images.map(ProcessFigure).join("")}
+            </div>
+            <div>
+              <h3>${section.title}</h3>
+              <p>${section.description}</p>
+            </div>
+          </article>
+        `;
+      }
+
+      function renderStats() {
+        const lupusCount = medicalVideoData.filter((video) => video.series === "lupus").length;
+        const rheumatoidCount = medicalVideoData.filter((video) => video.series === "rheumatoid").length;
+        const durations = medicalVideoData.map((video) => durationToSeconds(video.duration)).filter((value) => value !== null);
+        document.querySelector("[data-total-summary]").textContent = `2 个疾病主题 / ${medicalVideoData.length} 条视频`;
+        document.querySelector("[data-total-count]").textContent = `${medicalVideoData.length} 条`;
+        document.querySelector("[data-duration-range]").textContent = formatMinuteRange(durations);
+        document.querySelector("[data-library-stats]").innerHTML = `
+          <article><strong>2 个</strong><span>疾病主题</span></article>
+          <article><strong>${medicalVideoData.length} 条</strong><span>视频总数</span></article>
+          <article><strong>${lupusCount} / ${rheumatoidCount}</strong><span>红斑狼疮 / 类风湿关节炎</span></article>
+          <article><strong>独立完成</strong><span>视觉与 MG 动画制作</span></article>
+        `;
+      }
+
+      function renderTabs() {
+        document.querySelector("[data-series-tabs]").innerHTML = Object.entries(seriesLabels)
+          .map(([value, label]) => `<button type="button" data-series="${value}" class="${activeSeries === value ? "is-active" : ""}">${label}</button>`)
+          .join("");
+        document.querySelector("[data-category-tabs]").innerHTML = categories
+          .map((category) => `<button type="button" data-category="${category}" class="${activeCategory === category ? "is-active" : ""}">${category}</button>`)
+          .join("");
+      }
+
+      function getFilteredVideos() {
+        return medicalVideoData.filter((video) => {
+          const matchSeries = video.series === activeSeries;
+          const matchCategory = activeCategory === "全部" || video.category === activeCategory;
+          return !video.featured && matchSeries && matchCategory;
+        });
+      }
+
+      function renderLibrary() {
+        currentList = getFilteredVideos();
+        document.querySelector("[data-video-grid]").innerHTML = currentList.length
+          ? currentList.map(VideoCard).join("")
+          : `<p class="empty-library">当前分类下暂无视频。</p>`;
+        installFallbackImages();
+        installHoverPreview();
+      }
+
+      function renderFeaturedVideos() {
+        document.querySelector("[data-featured-videos]").innerHTML = medicalVideoData
+          .filter((video) => video.featured && video.videoSrc)
+          .slice(0, 2)
+          .map(FeaturedVideo)
+          .join("");
+      }
+
+      function renderProcess() {
+        document.querySelector("[data-process-list]").innerHTML = processSections.map(ProcessSection).join("");
+        document.querySelector("[data-iteration-list]").innerHTML = iterationCases.map(ProcessSection).join("");
+      }
+
+      function installFallbackImages() {
+        document.querySelectorAll("[data-fallback-poster]").forEach((image) => {
+          image.addEventListener(
+            "error",
+            () => {
+              const frame = image.closest(".thumb-frame, .process-figure");
+              if (!frame) return;
+              frame.innerHTML = `<div class="image-empty" aria-hidden="true"></div>`;
+            },
+            { once: true },
+          );
+        });
+      }
+
+      function openImageModal({ src, title, caption }) {
+        const modal = document.querySelector("[data-image-modal]");
+        const image = modal.querySelector("[data-image-modal-img]");
+        image.src = src;
+        image.alt = title || caption || "制作过程截图";
+        modal.querySelector("[data-image-modal-title]").textContent = title || "制作过程截图";
+        modal.querySelector("[data-image-modal-caption]").textContent = caption || "";
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+      }
+
+      function closeImageModal() {
+        const modal = document.querySelector("[data-image-modal]");
+        const image = modal.querySelector("[data-image-modal-img]");
+        modal.setAttribute("aria-hidden", "true");
+        image.removeAttribute("src");
+        image.alt = "";
+        document.body.classList.remove("modal-open");
+      }
+
+      function installImageZoom() {
+        document.querySelectorAll("[data-image-zoom]").forEach((button) => {
+          if (button.dataset.ready === "true") return;
+          button.dataset.ready = "true";
+          button.addEventListener("click", () => openImageModal(button.dataset));
+        });
+        document.querySelectorAll("[data-image-modal-close]").forEach((target) => target.addEventListener("click", closeImageModal));
+      }
+
+      function checkFeaturedVideos() {
+        document.querySelectorAll("[data-video-frame]").forEach((frame) => {
+          const video = frame.querySelector("video");
+          const missing = frame.querySelector("[data-video-missing]");
+          if (!video || !missing) return;
+          video.addEventListener("error", () => {
+            video.remove();
+            missing.classList.remove("is-hidden");
+          });
+        });
+      }
+
+      let activePreview = null;
+
+      function stopPreview(preview) {
+        if (!preview) return;
+        preview.pause();
+        preview.currentTime = 0;
+        preview.removeAttribute("src");
+        preview.load();
+        preview.classList.remove("is-active");
+        preview.closest(".preview-frame")?.classList.remove("is-previewing");
+        if (activePreview === preview) activePreview = null;
+      }
+
+      function installHoverPreview() {
+        if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+        document.querySelectorAll(".library-card").forEach((card) => {
+          const preview = card.querySelector(".hover-preview");
+          if (!preview || preview.dataset.ready === "true") return;
+          preview.dataset.ready = "true";
+          card.addEventListener("mouseenter", () => {
+            if (activePreview && activePreview !== preview) stopPreview(activePreview);
+            activePreview = preview;
+            if (!preview.getAttribute("src")) {
+              preview.src = preview.dataset.previewSrc;
+            }
+            preview.currentTime = 0;
+            preview.classList.add("is-active");
+            preview.closest(".preview-frame")?.classList.add("is-previewing");
+            preview.play().catch(() => {});
+          });
+          card.addEventListener("mouseleave", () => stopPreview(preview));
+          card.addEventListener("focusout", () => stopPreview(preview));
+        });
+      }
+
+      function openModal(index) {
+        stopPreview(activePreview);
+        const modal = document.querySelector("[data-video-modal]");
+        const content = document.querySelector("[data-modal-content]");
+        modalIndex = (index + currentList.length) % currentList.length;
+        const video = currentList[modalIndex];
+        const videoSrc = resolvePublicAsset(video.videoSrc);
+        const posterAttr = video.posterSrc ? ` poster="${resolvePublicAsset(video.posterSrc)}"` : "";
+        const modalMeta = [seriesLabels[video.series], video.category, durationText(video)].filter(Boolean).join(" / ");
+
+        document.body.classList.add("modal-open");
+        modal.setAttribute("aria-hidden", "false");
+        content.innerHTML = `
+          <h3 id="modal-title">${video.title}</h3>
+          <p>${modalMeta}</p>
+          <div class="video-frame modal-video-frame">
+            <video controls preload="metadata" playsinline${posterAttr}>
+              <source src="${videoSrc}" type="video/mp4" />
+              该视频暂时无法播放。
+            </video>
+            <div class="media-missing is-hidden" data-modal-video-missing>${createMissingNotice()}</div>
+          </div>
+        `;
+        content.querySelector("video")?.addEventListener("error", () => {
+          content.querySelector("video")?.remove();
+          content.querySelector("[data-modal-video-missing]")?.classList.remove("is-hidden");
+        });
+        modal.querySelector("[data-modal-close]").focus();
+      }
+
+      function closeModal() {
+        const modal = document.querySelector("[data-video-modal]");
+        const content = document.querySelector("[data-modal-content]");
+        content.querySelector("video")?.pause();
+        content.innerHTML = "";
+        document.body.classList.remove("modal-open");
+        modal.setAttribute("aria-hidden", "true");
+      }
+
+      function installModal() {
+        const modal = document.querySelector("[data-video-modal]");
+        document.querySelector("[data-video-grid]").addEventListener("click", (event) => {
+          const button = event.target.closest("[data-video-id]");
+          if (!button) return;
+          const index = currentList.findIndex((video) => video.id === button.dataset.videoId);
+          if (index >= 0) openModal(index);
+        });
+        document.querySelectorAll("[data-modal-close]").forEach((target) => target.addEventListener("click", closeModal));
+        document.querySelector("[data-modal-prev]").addEventListener("click", () => openModal(modalIndex - 1));
+        document.querySelector("[data-modal-next]").addEventListener("click", () => openModal(modalIndex + 1));
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && modal.getAttribute("aria-hidden") === "false") closeModal();
+          if (event.key === "Escape" && document.querySelector("[data-image-modal]").getAttribute("aria-hidden") === "false") closeImageModal();
+        });
+      }
+
+      function installFilters() {
+        document.querySelector("[data-series-tabs]").addEventListener("click", (event) => {
+          const button = event.target.closest("[data-series]");
+          if (!button) return;
+          activeSeries = button.dataset.series;
+          activeCategory = "全部";
+          renderTabs();
+          renderLibrary();
+        });
+        document.querySelector("[data-category-tabs]").addEventListener("click", (event) => {
+          const button = event.target.closest("[data-category]");
+          if (!button) return;
+          activeCategory = button.dataset.category;
+          renderTabs();
+          renderLibrary();
+        });
+      }
+
+      renderStats();
+      renderTabs();
+      renderFeaturedVideos();
+      renderLibrary();
+      renderProcess();
+      installFallbackImages();
+      installImageZoom();
+      checkFeaturedVideos();
+      installFilters();
+      installModal();
+    </script>
+  </body>
+</html>
+

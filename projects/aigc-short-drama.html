@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>凝视者 / OBSERVATION | 吴诺晨作品集</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <script src="../src/data/observationProject.js"></script>
+  </head>
+  <body class="observation-page">
+    <header class="site-header">
+      <a class="brand bilingual" href="../index.html">吴诺晨作品集 <span class="en">Portfolio</span></a>
+      <nav class="nav-links"><a href="../index.html">返回首页</a></nav>
+    </header>
+
+    <main>
+      <section class="observation-hero">
+        <div class="observation-hero__copy">
+          <p class="eyebrow" data-subtitle></p>
+          <h1><span data-title></span><small data-english-title></small></h1>
+          <div class="observation-tags" data-tags></div>
+          <p data-summary></p>
+          <p class="observation-status" data-status></p>
+        </div>
+        <div class="observation-hero__video" data-hero-video></div>
+      </section>
+
+      <section class="observation-info" aria-label="项目概览" data-info></section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Concept</p>
+          <h2>项目概念</h2>
+        </div>
+        <div class="observation-concept">
+          <div class="observation-copy">
+            <p>
+              《凝视者》以“被观看的生存实验”为核心。直播观众不只是旁观者，他们可以通过弹幕、投票、打赏与系统选择影响角色处境。两位主角既被迫共同求生，又无法确认对方是否值得信任。
+            </p>
+            <p>
+              项目希望将直播平台界面转化为叙事系统，使弹幕、倒计时、投票和系统警告不仅承担信息展示功能，也直接推动剧情发展。
+            </p>
+          </div>
+          <div class="observation-keywords" data-concept-keywords></div>
+        </div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Pilot Episodes</p>
+          <h2>试播剧集</h2>
+        </div>
+        <div class="episode-showcase" data-episodes></div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Key Frames</p>
+          <h2>关键画面</h2>
+        </div>
+        <p class="observation-section-note">
+          关键画面来自最终成片，用于展示异常空间、直播弹幕、系统警告、人物相遇和危险升级等叙事节点。
+        </p>
+        <div class="observation-image-grid keyframe-grid" data-keyframes></div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Storyboard Design</p>
+          <h2>分镜设计</h2>
+        </div>
+        <p class="observation-section-note">
+          在进行AI图像和动态镜头生成前，先通过分镜确定人物出场顺序、景别变化、系统UI出现节点和每集结尾钩子。分镜用于约束AI素材生成方向，减少镜头之间的叙事跳跃。
+        </p>
+        <div class="storyboard-grid" data-storyboard></div>
+        <div class="storyboard-compare">
+          <div>
+            <h3>分镜草图 / 镜头规划</h3>
+            <p>先确定空间、人物行动和系统介入节点。</p>
+          </div>
+          <span aria-hidden="true">→</span>
+          <div>
+            <h3>最终画面 / 成片镜头</h3>
+            <p>经过AI生成、素材筛选和后期合成，转化为最终试播镜头。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Short-form Narrative Structure</p>
+          <h2>短内容叙事结构</h2>
+        </div>
+        <div class="narrative-timeline">
+          <article><span>01</span><h3>氛围建立</h3><p>通过黑暗走廊、房门和监控画面建立异常空间。</p></article>
+          <article><span>02</span><h3>主角进入</h3><p>K进入直播场景，但尚不清楚观看者和系统规则。</p></article>
+          <article><span>03</span><h3>规则揭示</h3><p>弹幕、直播界面和系统警告逐步出现。</p></article>
+          <article><span>04</span><h3>第二角色登场</h3><p>白鸦被系统连接进场，形成双男主关系核心。</p></article>
+          <article><span>05</span><h3>危险升级</h3><p>投票、倒计时或系统判定提高事件压力。</p></article>
+          <article><span>06</span><h3>结尾钩子</h3><p>以人物关系或新规则作为下一集悬念。</p></article>
+        </div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Live-stream System UI</p>
+          <h2>直播系统视觉设计</h2>
+        </div>
+        <p class="observation-section-note">
+          以黑色监控界面、冷蓝信息层和高饱和警告红构建统一的系统视觉。不同界面分别承担观看、投票、判定、倒计时和危险提示功能，使直播系统本身成为推动剧情的叙事角色。
+        </p>
+        <div class="ui-system-grid" data-ui-groups></div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Character Design</p>
+          <h2>角色设计</h2>
+        </div>
+        <div class="character-grid" data-characters></div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Environment</p>
+          <h2>场景与空间</h2>
+        </div>
+        <p class="observation-section-note">
+          场景统一采用冷暗工业空间、老旧建筑和监控设备元素，形成封闭、危险、被观察和无法确认出口的氛围。
+        </p>
+        <div class="observation-image-grid environment-grid" data-environments></div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">AI-assisted Production Workflow</p>
+          <h2>AI辅助短剧制作流程</h2>
+        </div>
+        <div class="workflow-block">
+          <div>
+            <p>
+              生成式AI用于扩展角色、场景和镜头方案，提高视觉素材探索和动态镜头生产效率。人工负责故事方向、人物关系、分镜设计、镜头选择、结果筛选、系统UI设计、信息层级、二次修改、节奏控制、后期合成与最终交付。
+            </p>
+          </div>
+          <div class="workflow-list" data-workflow></div>
+          <div class="human-task-list" data-human-tasks></div>
+        </div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Production Process</p>
+          <h2>制作过程</h2>
+        </div>
+        <div class="observation-image-grid process-grid" data-process></div>
+      </section>
+
+      <section class="observation-section">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Project Strengths</p>
+          <h2>项目优势</h2>
+        </div>
+        <div class="observation-strengths" data-strengths></div>
+      </section>
+
+      <section class="observation-section observation-reflection">
+        <div class="observation-section__heading">
+          <p class="eyebrow">Reflection</p>
+          <h2>项目反思</h2>
+        </div>
+        <div class="observation-copy">
+          <p>
+            三集试播初步验证了双男主直播悬疑题材、系统UI叙事和AI短内容生产流程的可行性。
+          </p>
+          <p>
+            在制作过程中，角色跨镜头一致性、动作连续性与复杂空间调度是影响观感的关键因素，也让我更明确地意识到分镜约束和信息层级控制的重要性。
+          </p>
+          <p>
+            下一阶段的优化方向将集中在角色参考体系、镜头连续性和直播界面信息节奏上，使短剧在悬疑氛围、系统UI和人物关系之间形成更稳定的叙事表达。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="video-modal observation-video-modal" data-video-modal aria-hidden="true">
+      <button class="video-modal__backdrop" type="button" data-video-close aria-label="关闭视频"></button>
+      <div class="video-modal__panel" role="dialog" aria-modal="true" aria-label="剧集播放器">
+        <button class="video-modal__close" type="button" data-video-close aria-label="关闭">×</button>
+        <div class="video-modal__body" data-video-body></div>
+      </div>
+    </div>
+
+    <div class="image-modal observation-image-modal" data-image-modal aria-hidden="true">
+      <button class="image-modal__backdrop" type="button" data-image-close aria-label="关闭图片预览"></button>
+      <figure class="image-modal__panel">
+        <button class="image-modal__close" type="button" data-image-close aria-label="关闭">×</button>
+        <img src="" alt="" data-modal-image />
+        <figcaption>
+          <strong data-modal-title></strong>
+          <span data-modal-caption></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <footer class="footer">
+      <p><a href="../index.html">返回首页</a></p>
+    </footer>
+
+    <script>
+      const project = window.OBSERVATION_PROJECT;
+
+      function escapeAttr(value) {
+        return String(value).replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
+      }
+
+      function missingImage() {
+        return `<div class="observation-missing" aria-hidden="true"></div>`;
+      }
+
+      function imageFrame(item, { zoom = true, contain = false } = {}) {
+        const title = escapeAttr(item.title || "");
+        const caption = escapeAttr(item.caption || "");
+        const img = `
+          <img src="${item.src}" alt="${title}" loading="lazy" class="${contain ? "is-contain" : ""}" onerror="this.closest('figure').classList.add('is-missing')" />
+          ${missingImage(item.src, title)}
+        `;
+        return `
+          <figure>
+            ${
+              zoom
+                ? `<button class="observation-image-button" type="button" data-image-zoom data-src="${item.src}" data-title="${title}" data-caption="${caption}" aria-label="查看${title}大图">${img}<span class="zoom-hint" aria-hidden="true">↗</span></button>`
+                : `<div class="observation-image-frame">${img}</div>`
+            }
+            <figcaption><strong>${item.title}</strong>${item.caption ? `<span>${item.caption}</span>` : ""}</figcaption>
+          </figure>
+        `;
+      }
+
+      function videoMarkup(episode, className = "") {
+        return `
+          <video class="${className}" controls preload="metadata" playsinline poster="${episode.posterSrc}">
+            <source src="${episode.videoSrc}" type="video/mp4" />
+            该视频暂时无法播放。
+          </video>
+        `;
+      }
+
+      function renderPage() {
+        const firstEpisode = project.episodes[0];
+        document.querySelector("[data-subtitle]").textContent = project.subtitle;
+        document.querySelector("[data-title]").textContent = project.title;
+        document.querySelector("[data-english-title]").textContent = project.englishTitle;
+        document.querySelector("[data-summary]").textContent = project.summary;
+        document.querySelector("[data-status]").textContent = project.status;
+        document.querySelector("[data-tags]").innerHTML = project.tags.map((tag) => `<span>${tag}</span>`).join("");
+        document.querySelector("[data-info]").innerHTML = project.info
+          .map((item) => `<article><b>${item.label}</b><span>${item.value}</span></article>`)
+          .join("");
+        document.querySelector("[data-hero-video]").innerHTML = `
+          ${videoMarkup(firstEpisode, "hero-video")}
+          <p>${firstEpisode.episode} / ${firstEpisode.title} / ${firstEpisode.duration}</p>
+        `;
+
+        document.querySelector("[data-concept-keywords]").innerHTML = project.conceptKeywords
+          .map((item) => `<article><span>${item.number}</span><h3>${item.title}</h3><p>${item.text}</p></article>`)
+          .join("");
+
+        const [featured, ...others] = project.episodes;
+        document.querySelector("[data-episodes]").innerHTML = `
+          <article class="episode-card is-featured" data-play-episode="${featured.id}" tabindex="0">
+            <img src="${featured.posterSrc}" alt="${featured.title}" loading="lazy" />
+            <div>
+              <span>${featured.episode}</span>
+              <h3>${featured.title}</h3>
+              <p>${featured.description}</p>
+              <small>${featured.duration}</small>
+              <strong>播放本集 →</strong>
+            </div>
+          </article>
+          <div class="episode-secondary-grid">
+            ${others
+              .map(
+                (episode) => `
+                  <article class="episode-card" data-play-episode="${episode.id}" tabindex="0">
+                    <img src="${episode.posterSrc}" alt="${episode.title}" loading="lazy" />
+                    <div>
+                      <span>${episode.episode}</span>
+                      <h3>${episode.title}</h3>
+                      <p>${episode.description}</p>
+                      <small>${episode.duration}</small>
+                      <strong>播放本集 →</strong>
+                    </div>
+                  </article>
+                `,
+              )
+              .join("")}
+          </div>
+        `;
+
+        document.querySelector("[data-keyframes]").innerHTML = project.keyframes.map((item) => imageFrame(item)).join("");
+        document.querySelector("[data-storyboard]").innerHTML = project.storyboard
+          .map((item) => imageFrame(item, { contain: true }))
+          .join("");
+        document.querySelector("[data-ui-groups]").innerHTML = project.uiGroups
+          .map(
+            (group) => `
+              <article>
+                <div>
+                  <h3>${group.title}</h3>
+                  <p>${group.text}</p>
+                </div>
+                <div class="ui-image-row">
+                  ${group.images.map((item) => imageFrame(item, { contain: true })).join("")}
+                </div>
+              </article>
+            `,
+          )
+          .join("");
+        document.querySelector("[data-characters]").innerHTML = project.characters
+          .map(
+            (character) => `
+              <article>
+                <div>
+                  <h3>${character.name}</h3>
+                  <p>${character.description}</p>
+                </div>
+                <div class="character-image-pair">
+                  ${character.images.map((item) => imageFrame(item, { contain: true })).join("")}
+                </div>
+              </article>
+            `,
+          )
+          .join("");
+        document.querySelector("[data-environments]").innerHTML = project.environments.map((item) => imageFrame(item)).join("");
+        document.querySelector("[data-workflow]").innerHTML = project.workflow
+          .map((item, index) => `<span>${String(index + 1).padStart(2, "0")} ${item}</span>`)
+          .join("");
+        document.querySelector("[data-human-tasks]").innerHTML = project.humanTasks.map((item) => `<span>${item}</span>`).join("");
+        document.querySelector("[data-process]").innerHTML = project.process.map((item) => imageFrame(item, { contain: true })).join("");
+        document.querySelector("[data-strengths]").innerHTML = project.strengths
+          .map((item) => `<article><span>${item.number}</span><h3>${item.title}</h3><p>${item.text}</p></article>`)
+          .join("");
+      }
+
+      function installVideoModal() {
+        const modal = document.querySelector("[data-video-modal]");
+        const body = document.querySelector("[data-video-body]");
+
+        function closeModal() {
+          modal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("modal-open");
+          const video = body.querySelector("video");
+          if (video) video.pause();
+          body.innerHTML = "";
+        }
+
+        document.addEventListener("click", (event) => {
+          const card = event.target.closest("[data-play-episode]");
+          if (!card) return;
+          const episode = project.episodes.find((item) => item.id === card.dataset.playEpisode);
+          if (!episode) return;
+          body.innerHTML = `
+            <h3>${episode.episode} / ${episode.title}</h3>
+            ${videoMarkup(episode)}
+          `;
+          modal.setAttribute("aria-hidden", "false");
+          document.body.classList.add("modal-open");
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Enter") {
+            const card = event.target.closest?.("[data-play-episode]");
+            if (card) card.click();
+          }
+          if (event.key === "Escape" && modal.getAttribute("aria-hidden") === "false") closeModal();
+        });
+
+        document.querySelectorAll("[data-video-close]").forEach((button) => button.addEventListener("click", closeModal));
+      }
+
+      function installImageModal() {
+        const modal = document.querySelector("[data-image-modal]");
+        const image = document.querySelector("[data-modal-image]");
+        const title = document.querySelector("[data-modal-title]");
+        const caption = document.querySelector("[data-modal-caption]");
+
+        function closeModal() {
+          modal.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("modal-open");
+          image.src = "";
+        }
+
+        document.addEventListener("click", (event) => {
+          const button = event.target.closest("[data-image-zoom]");
+          if (!button) return;
+          image.src = button.dataset.src;
+          image.alt = button.dataset.title;
+          title.textContent = button.dataset.title;
+          caption.textContent = button.dataset.caption || "";
+          modal.setAttribute("aria-hidden", "false");
+          document.body.classList.add("modal-open");
+        });
+
+        document.querySelectorAll("[data-image-close]").forEach((button) => button.addEventListener("click", closeModal));
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && modal.getAttribute("aria-hidden") === "false") closeModal();
+        });
+      }
+
+      renderPage();
+      installVideoModal();
+      installImageModal();
+    </script>
+  </body>
+</html>
